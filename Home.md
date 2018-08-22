@@ -7,3 +7,11 @@ Some packages require additional libraries to be installed in order to work. We 
 ```bash
 sudo apt install libatlas-base-dev
 ```
+
+## opencv-python
+
+## opencv-contrib-python
+
+## opencv-python-headless
+
+## opencv-python-contrib-headless
